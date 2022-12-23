@@ -1,0 +1,13 @@
+Welcome to the fencing_tableau wiki!
+
+The purpose of this programme is to assist in the running of small and informal fencing tournaments at a club level (up to 32 fencers).
+
+It will aim to provide the option of having one or two preliminary rounds, followed by a direct elimination, with the additional option of having placement matches or a repechage.
+
+It aims to provide the possibility both of a seeded starting list and of random seeding.
+
+Contents:
+
+1. Maximal Aspirations
+2. Official Guidelines (FIE & DFB)
+3. Programme Functions
