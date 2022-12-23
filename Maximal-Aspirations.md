@@ -1,0 +1,1 @@
+Some thoughts and considerations on what options, functions and features a fencing programme could have. The purpose is not to provide an overview of future features, but rather to delineate the space of possibilities within which this programme exists.
