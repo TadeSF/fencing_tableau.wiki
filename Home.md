@@ -8,6 +8,6 @@ It aims to provide the possibility both of a seeded starting list and of random 
 
 Contents:
 
-[1. Maximal Aspirations](https://github.com/TadeSF/fencing_tableau/wiki/Maximal-Aspirations) /n
+[1. Maximal Aspirations](https://github.com/TadeSF/fencing_tableau/wiki/Maximal-Aspirations)
 [2. Official Guidelines (FIE & DFB)](https://github.com/TadeSF/fencing_tableau/wiki/Official-Guidelines)
 3. Programme Functions
