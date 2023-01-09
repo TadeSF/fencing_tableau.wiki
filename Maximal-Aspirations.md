@@ -16,7 +16,7 @@ Allgemeine Features/Optionen:
 * Altersklassen.
 * Rollstuhl/Laufen.
 * (Separate Wertung gemäß obiger Faktoren).
-* 4-512 Teilnehmende (prinzipiell hohe Erweiterbarkeit nach oben).
+* 4-512 Teilnehmende (prinzipiell hohe Erweiterbarkeit nach oben). (128 ist vermutlich der Standard.)
 * Verschiedene Turniermodi (ein/zwei/keine Vorrunde, mit/ohne Setzung, mit/ohne Hoffnungslauf, ABC…-Finals).
 * Anzahl der vorhandenen Bahnen.
 * Variation der Wettkampf-Parameter (Zeit & Punkte der individuellen Runden/Gefechte).
