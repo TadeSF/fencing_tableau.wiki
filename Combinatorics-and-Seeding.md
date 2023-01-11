@@ -28,16 +28,28 @@ The elimination of fencers in the preliminary round is unusual for most tourname
 
 ### Groups in General
 
-
+The order of matches within the groups should aim to distribute them fairly and evenly. When only one piste is used per group, each fencer should have a break of at least one match between matches. In larger groups the length of breaks should also not be too long and the number of longer breaks should be evenly distributed between all fencers in the group. It is also preferable to evenly distribute the amount of times each fencer occupies each side of the piste (local conditions can give an edge to the person occupying a particular side). It was formerly common practice to place left-handed fencers, when facing right-handed fencers, on the left side of the piste. This is, however, no longer officially required.
 
 ### Elimination Rounds (128-8)
 
+The elimination round usually consists of the next highest power of two to the number of participants, the fencer ranked first is matched with the 2^xth fencer, the 2nd with the 2^x-1 and so forth. If the number of fencers is less than 2^x, the highest ranked fencers get a bye for that round. (I.e. if there are 2^x-n fencers, the first n fencers get a bye and the n+1th fencer faces the last placed fencer.) In the subsequent rounds byes only have to be given if one or more fencers leave the competition due to injury or disqualification. (Disqualified fencers are entirely eliminated from the standings -- including all matches they fought up to the point of disqualification --, injured fencers usually retain the rank they had before their injury.)
+
+If the lower ranked fencer wins an elimination match, they usually assume the defeated fencer's position in the tournament tree. They do not, however, assume their rank in the interim or final ranking. (I.e. if the 1st ranked fencer is defeated by the 32nd in the round of 32 (assuming that in all other matches the higher ranked fencer wins), the victorious fencer assumes the 16th rank, whereas the other fencer is eliminated with a final rank of 17th. If the lower ranked fencer wins in multiple matches, the relative rank from the previous round is retained. If all lower ranked fencers win in the quarter-finals, the interim ranking would be: 5,6,7,8,1,2,3,4.) This is only relevant if there are no placement matches.
+
 ### Finals
 
+Even if there are no placement matches in general, the two defeated semi-finalists will often fight a bronze-medal match. If this is not the case, they are both awarded the third place, irrespective of their interim ranks.
+
 ### Placement Matches
+
+If there are no placement matches, the fencers eliminated after the first round are ranked solely on the basis of their relative performance in the preliminary round(s). It also means that there is a significant difference in the number of matches fought by those who are eliminated in the first elimination round and those who reach the final. If there is a sufficient capacity of pistes, it can be desireable for all fencers to have the opportunity to have a large number of matches.
 
 ### Repecharge
 
 ### Marathon
 
 ### (Swiss System)
+
+### Mixed Competitions
+
+If the competition is mixed, a separate final rating by gender may be provided, particularly of the highest ranked woman, so that they can be individually honoured. This is usually only done for the final rankings and not at any intermediate stage.
