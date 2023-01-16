@@ -44,6 +44,8 @@ Even if there are no placement matches in general, the two defeated semi-finalis
 
 If there are no placement matches, the fencers eliminated after the first round are ranked solely on the basis of their relative performance in the preliminary round(s). It also means that there is a significant difference in the number of matches fought by those who are eliminated in the first elimination round and those who reach the final. If there is a sufficient capacity of pistes, it can be desireable for all fencers to have the opportunity to have a large number of matches.
 
+Placement matches are held between the losers of the preceding elimination round. In effect they mirror the elimination round. (E.g. after the round of 64
+
 ### Repecharge
 
 ### Marathon
