@@ -50,7 +50,7 @@ If there are no placement matches, the fencers eliminated after the first round 
 
 Placement matches are held between the losers of the preceding elimination round. In effect they mirror the elimination round. (E.g. after the round of 32, the 17th faces the 32nd, the 25th the 24th and so on. This is repeated after each round. The fencers do not have multiple elimination matches. If one or more higher ranked fencers lose their elimination matches in a given round, there are two possibilities: Either they assume the placement of the fencer that defeated them, or they are ranked above the highest lower ranked fencer to lose their elimination bout. The former is significantly easier to implement, the latter is somewhat fairer for all fencers.
 
-### Repecharge
+### Repechage
 
 A repecharge is usually only used for very small tournaments (16 fencers or fewer). It offers the possibility for fencers to come back into the main table after they have been eliminated in the first round. Effectively a fencer is only eliminated after they have lost their second match. A normal round of 16 is held. The losers (A) of this round then face eachother (16-9, 12-13, 14-11, 10-15), as do the victors (B) (in the normal order of a round of 8). The victors of the former matches then face the losers of the latter matches (C). The victors of (C) then face the victors of (B) in the quater finals. The rest of the elimination (QF & F) procedes as normal.
 
